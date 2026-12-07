@@ -1,0 +1,383 @@
+/* =================================
+   1. MAIN APPLICATION LAYOUT
+================================= */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  min-height: 100vh;
+  flex-shrink: 0;
+  padding: 28px 18px 20px;
+  background: var(--sidebar);
+  color: #ffffff;
+}
+
+.main-area {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.page-content {
+  flex: 1;
+  width: 100%;
+  padding: 32px;
+}
+
+/* =================================
+   2. BRAND
+================================= */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  margin-bottom: 45px;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  white-space: nowrap;
+}
+
+.brand:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.brand-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.brand-text {
+  font-size: 19px;
+}
+
+/* =================================
+   3. SIDEBAR NAVIGATION
+================================= */
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-label {
+  margin: 0 10px 12px;
+  padding: 12px 0 0;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 46px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.sidebar-nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.sidebar-nav a.active {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+}
+
+.nav-icon svg {
+  display: block;
+  width: 21px;
+  height: 21px;
+}
+
+/* =================================
+   4. SIDEBAR FOOTER
+================================= */
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 18px 10px 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #cbd5e1;
+}
+
+.sidebar-footer-content {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.sidebar-footer small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* =================================
+   5. TOPBAR
+================================= */
+
+.topbar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 90px;
+  padding: 18px 30px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.topbar-heading h1 {
+  margin: 0 0 5px;
+  color: var(--text);
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.topbar-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* =================================
+   6. USER INFORMATION
+================================= */
+
+.topbar .user-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.user-details strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.user-details span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* =================================
+   7. TOPBAR LOGOUT
+================================= */
+
+.topbar form {
+  margin: 0;
+}
+
+.topbar .btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* =================================
+   8. FOOTER
+================================= */
+
+.footer {
+  padding: 20px 30px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+/* =================================
+   9. RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 1000px) {
+  .sidebar {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .brand-text {
+    font-size: 16px;
+  }
+
+  .topbar {
+    padding: 16px 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .brand {
+    margin-bottom: 20px;
+    padding: 5px 10px 14px;
+  }
+
+  .sidebar-label {
+    display: none;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .sidebar-nav a {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    min-height: auto;
+    padding: 16px 18px;
+  }
+
+  .topbar-heading h1 {
+    font-size: 17px;
+  }
+
+  .topbar-actions {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .topbar .user-info {
+    text-align: left;
+  }
+
+  .page-content {
+    padding: 20px 15px;
+  }
+
+  .footer {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 400px) {
+  .topbar-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-content {
+    padding: 15px 10px;
+  }
+
+  .sidebar-nav a {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+}

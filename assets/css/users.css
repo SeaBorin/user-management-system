@@ -1,0 +1,453 @@
+/* =================================
+   1. USER MANAGEMENT
+================================= */
+
+.users-management-card {
+  margin-bottom: 25px;
+}
+
+.user-filter-form {
+  display: grid;
+  grid-template-columns: minmax(200px, 2fr) minmax(160px, 1fr) auto;
+  gap: 15px;
+  align-items: end;
+  padding: 20px;
+  margin-bottom: 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.user-filter-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.user-filter-form input,
+.user-filter-form select {
+  width: 100%;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-actions .btn {
+  min-height: 42px;
+}
+
+.users-table-wrapper {
+  margin-top: 10px;
+}
+
+.user-table-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 140px;
+}
+
+.table-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.user-table-name strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.user-actions form {
+  margin: 0;
+}
+
+.current-account-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.users-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.users-pagination p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.users-pagination .pagination {
+  margin-top: 0;
+}
+
+/* =================================
+   2. ADD USER
+================================= */
+
+.add-user-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 25px;
+}
+
+.add-user-card,
+.add-user-info {
+  padding: 25px;
+}
+
+.add-user-card .dashboard-section-header {
+  margin-bottom: 25px;
+}
+
+.add-user-icon,
+.edit-user-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #eef2ff;
+  color: var(--primary);
+  font-size: 22px;
+}
+
+.add-user-card .form-group {
+  margin-bottom: 21px;
+}
+
+.add-user-card .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.add-user-card .form-group small {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.add-user-actions,
+.edit-user-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.add-user-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 16px;
+  border-radius: 11px;
+  background: #eef2ff;
+  color: var(--primary);
+  font-size: 20px;
+}
+
+.add-user-info h3 {
+  margin-bottom: 9px;
+  font-size: 16px;
+}
+
+.add-user-info > p {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.permission-item,
+.summary-permission {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 17px;
+}
+
+.permission-dot {
+  width: 9px;
+  height: 9px;
+  min-width: 9px;
+  margin-top: 5px;
+  border-radius: 50%;
+}
+
+.permission-admin {
+  background: #8b5cf6;
+}
+
+.permission-user {
+  background: #3b82f6;
+}
+
+.permission-item strong,
+.summary-permission strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.permission-item p,
+.summary-permission p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.security-note {
+  padding: 14px;
+  margin-top: 25px;
+  border: 1px solid #c7d2fe;
+  border-radius: 10px;
+  background: #eef2ff;
+}
+
+.security-note strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #4338ca;
+  font-size: 12px;
+}
+
+.security-note p {
+  color: #4b5563;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =================================
+   3. EDIT USER
+================================= */
+
+.edit-user-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 25px;
+}
+
+.edit-user-card,
+.edit-user-summary {
+  padding: 28px;
+  border-radius: 16px;
+}
+
+.edit-user-card .dashboard-section-header {
+  margin-bottom: 28px;
+}
+
+.edit-user-card .dashboard-section-header h2 {
+  margin-bottom: 6px;
+  font-size: 19px;
+}
+
+.edit-user-card .dashboard-section-header p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.edit-user-card .form-group {
+  margin-bottom: 22px;
+}
+
+.edit-user-card .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.edit-user-card .form-group input,
+.edit-user-card .form-group select {
+  width: 100%;
+  min-height: 46px;
+}
+
+.edit-user-card .form-group select:disabled {
+  background: #f3f4f6;
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.edit-user-card .form-group small {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* User summary */
+
+.edit-user-summary {
+  text-align: center;
+}
+
+.edit-user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.edit-user-summary h3 {
+  margin-bottom: 6px;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.edit-user-email {
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.edit-user-summary > .badge {
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.edit-own-account-note {
+  padding: 10px;
+  margin-top: 14px;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.edit-summary-divider {
+  height: 1px;
+  margin: 24px 0;
+  background: var(--border);
+}
+
+.edit-user-summary h4 {
+  margin-bottom: 20px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.summary-permission {
+  gap: 12px;
+  text-align: left;
+}
+
+.summary-permission strong {
+  font-size: 13px;
+}
+
+.summary-permission p {
+  font-size: 12px;
+}
+
+/* =================================
+   4. RESPONSIVE USER PAGES
+================================= */
+
+@media (max-width: 850px) {
+  .add-user-layout,
+  .edit-user-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .user-filter-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filter-search,
+  .filter-actions {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .add-user-card,
+  .add-user-info,
+  .edit-user-card,
+  .edit-user-summary {
+    padding: 20px;
+  }
+
+  .add-user-actions,
+  .edit-user-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-user-actions .btn,
+  .edit-user-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 550px) {
+  .user-filter-form {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .filter-search,
+  .filter-actions {
+    grid-column: auto;
+  }
+
+  .filter-actions .btn {
+    flex: 1;
+  }
+
+  .users-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

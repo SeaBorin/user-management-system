@@ -1,0 +1,473 @@
+/* =================================
+   1. PROFILE PAGE
+================================= */
+
+.profile-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-overview {
+  padding: 30px 24px;
+  text-align: center;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+.profile-name {
+  margin-bottom: 6px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile-email {
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.profile-role {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-role-admin {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.profile-role-user {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.profile-divider {
+  height: 1px;
+  margin: 25px 0;
+  background: var(--border);
+}
+
+.profile-overview-details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.profile-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.profile-detail span {
+  color: var(--muted);
+}
+
+.profile-detail strong {
+  color: var(--text);
+  font-size: 13px;
+  text-align: right;
+}
+
+.profile-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #15803d !important;
+}
+
+.profile-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.profile-edit-button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.profile-information,
+.profile-security {
+  padding: 26px;
+}
+
+.profile-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.profile-section-heading h3 {
+  margin-bottom: 6px;
+  font-size: 17px;
+}
+
+.profile-section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.profile-section-icon,
+.profile-security-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #eef2ff;
+  color: var(--primary);
+  font-size: 20px;
+}
+
+.profile-information-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-information-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-information-item:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.profile-information-label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.profile-information-value {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.profile-security-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--background);
+}
+
+.profile-security-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #e0e7ff;
+  font-size: 19px;
+}
+
+.profile-security-content strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.profile-security-content p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =================================
+   2. EDIT PROFILE
+================================= */
+
+.edit-profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.edit-profile-form-card,
+.edit-profile-preview {
+  padding: 26px;
+}
+
+.edit-profile-form-card .profile-section-heading {
+  margin-bottom: 28px;
+}
+
+.edit-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.edit-profile-preview {
+  text-align: center;
+}
+
+.edit-profile-preview > h3:first-child {
+  text-align: left;
+  font-size: 17px;
+}
+
+.edit-profile-preview-description {
+  margin: 6px 0 24px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: left;
+}
+
+.edit-profile-avatar {
+  width: 76px;
+  height: 76px;
+  font-size: 30px;
+}
+
+.edit-profile-preview-name {
+  margin-bottom: 6px;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.edit-profile-preview-email {
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.edit-profile-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.edit-profile-tip-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #eef2ff;
+  font-size: 16px;
+}
+
+.edit-profile-tip strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.edit-profile-tip p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.edit-profile-tip a {
+  display: inline-block;
+  margin-top: 7px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =================================
+   3. CHANGE PASSWORD
+================================= */
+
+.change-password-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.change-password-card,
+.password-requirements-card {
+  padding: 26px;
+}
+
+.change-password-card .dashboard-section-header {
+  margin-bottom: 25px;
+}
+
+.change-password-card .form-group {
+  margin-bottom: 22px;
+}
+
+.change-password-card .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.change-password-card .form-group small {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.password-requirements-card h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.password-requirements-card > p {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.password-requirements {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.password-requirement {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.password-requirement-icon {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.change-password-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+/* =================================
+   4. RESPONSIVE PROFILE PAGES
+================================= */
+
+@media (max-width: 900px) {
+  .profile-layout,
+  .edit-profile-layout,
+  .change-password-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-information,
+  .profile-security,
+  .edit-profile-form-card,
+  .edit-profile-preview,
+  .change-password-card,
+  .password-requirements-card {
+    padding: 20px 16px;
+  }
+
+  .profile-information-item {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .profile-information-value {
+    text-align: left;
+  }
+
+  .profile-detail {
+    font-size: 12px;
+  }
+
+  .profile-section-heading {
+    align-items: flex-start;
+  }
+
+  .profile-actions {
+    justify-content: stretch;
+  }
+
+  .profile-actions .btn {
+    width: 100%;
+  }
+
+  .edit-profile-actions,
+  .change-password-actions {
+    flex-direction: column;
+  }
+
+  .edit-profile-actions .btn,
+  .change-password-actions .btn {
+    width: 100%;
+  }
+}
